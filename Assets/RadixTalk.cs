@@ -13,7 +13,6 @@ public class RadixTalk : MonoBehaviour {
    public KMAudio Audio;
 
    public OutlinedText outlinedText;
-   public AudioClip[] sounds;
 
    private int number, base1, radix, base2;
    private string alteredNumber, alteredRadix;
